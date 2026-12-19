@@ -1,0 +1,15 @@
+class Solution {
+public:
+    bool isPrefixString(string s, vector<string>& words) {
+
+        string prefix = "";
+        for(int i = 0; i < words.size(); i++){
+            prefix += words[i];
+            if(s == prefix) return true;
+
+            if(prefix.size() > s.size()) return false;
+        }
+        
+        return false;
+    }
+};
